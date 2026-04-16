@@ -1,0 +1,7 @@
+# Build outputs
+*.exe
+*.dll
+*.pdb
+settings.ini
+
+# Optional: If you want to include the exe for easy distribution, remove the *.exe line above.
